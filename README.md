@@ -1,91 +1,101 @@
-# Давид Константинович
-**Возраст:** 34 года 
-**Локация:** Иркутск, Россия  
-**Контакты:**  
-* **Email:** it38dato@yandex.ru  
-* **Telegram:** @Daaaato (основной), @Daaaato (резервный)  
-* **GitHub:** [://github.com](https://://github.com)  
+# Gabunia David Kontstantinovich
+* **Location:** Irkutsk, Remote work / office, Open to relocating to Georgia 
+* **Email:** it38dato@yandex.ru, it38dato@gmail.com
+* **Telegram:** @DatoUser
+* **GitHub:** [://github.com](https://://github.com/it38dato)  
 * **Сайт-портфолио:** [it38dato.github.io/it38dato](https://it38dato.github.io/it38dato/)
 * **LinkedIn:** [linkedin.com/in/david-gabuniia-58918b360](https://linkedin.com/in/david-gabuniia-58918b360)
 
-**Желаемый формат работы:** Удаленная работа / Фриланс.  
-**Готовность к переезду:** Готов к релокации в другие города России или в Грузию.
+---
+
+## About me
+
+I have over 8 years of experience in IT and telecommunications. My background primarily covers the operation of Linux/Windows systems, the administration of server and network hardware, as well as virtual and cloud services. 
+
+I have extensive experience providing high-level technical support (L2/L3), diagnosing complex IT services, resolving critical incidents, and developing scripts (Python, Bash, VBA) and queries (MySQL, PostgreSQL) to automate routine support tasks. I am also actively developing my skills in the DevOps domain and am familiar with tools such as Git, Docker, Docker Compose, CI/CD, Kubernetes (K8s), Ansible, Terraform, Prometheus, and Grafana. The only thing missing is hands-on experience with certain tools.I am capable of independently troubleshooting service issues, analyzing logs and configurations, identifying the root cause, and implementing a functional solution. 
+
+I have a strong command of written English and am proficient in reading and translating technical documentation. I am currently working on improving my spoken English and developing my conversational skills. I have also recently begun learning Georgian. I own a home in Georgia, so I am open to the possibility of relocating there if necessary.
+
+### Language skills:
+* **English:** At the level of reading and translating technical documentation (Elementary). Currently I am actively developing my speaking skills.
+* **Georgian:** I’m learning from scratch (my relatives live in Georgia, I’m deeply immersed in the language environment).
 
 ---
 
-## О себе
+## Professional skills:
 
-Backend-разработчик, специалист по базам данных и системный инженер с 8+ годами опыта в IT и телекоммуникациях. Обладаю глубокой экспертизой на стыке разработки и инфраструктуры. Специализируюсь на автоматизации процессов, парсинге данных любой сложности и проектировании/оптимизации баз данных. 
-
-Умею самостоятельно разбираться с архитектурными проблемами сервисов, анализировать логи, находить первопричины инцидентов и доводить решения до стабильного production-состояния. Нацелен на создание высокопроизводительных, отказоустойчивых решений и эффективную работу в команде.
-
-### Языковые навыки:
-* **Английский:** На уровне чтения и перевода технической документации (Elementary). В настоящее время активно развиваю навыки разговорной речи.
-* **Грузинский:** Изучаю с нуля (родственники живут в Грузии, глубоко погружен в языковую среду).
+* Python, Bash, PowerShell, Django, DRF, C++, VBA, requests, BeautifulSoup, aiogram, Selenium.
+* Linux, Docker, Nginx, Git, Windows Server, Nginx, Yandex Cloud, Timeweb Cloud.
+* PostgreSQL, Oracle Database, MS SQL Server, MySQL, ClickHouse, ETL, DBeaver, pgAdmin.
+* Ericsson / Nokia telecom equipment, Data automation, Technical support, server administration, software maintenance.
 
 ---
 
-## Профессиональные навыки (Стек)
+## Work experience
 
-* **Языки программирования & Автоматизация:** Python (Django, DRF, aiogram, requests, BeautifulSoup, Selenium), C, C++, Bash, PowerShell, VBA.
-* **Базы данных (СУБД):** PostgreSQL, MySQL, Oracle, Firebird, 1С. Проектирование структур, написание и оптимизация сложных SQL-запросов, работа с индексами, профилирование и устранение "узких мест" (bottlenecks).
-* **Инфраструктура & Облака:** Linux (Ubuntu/Debian/CentOS), Windows Server, Nginx, Yandex Cloud, Timeweb Cloud.
-* **Виртуализация & Контейнеризация:** Docker, Docker Compose, QEMU-KVM, VMware, Hyper-V, VirtualBox.
-* **Инструменты разработчика:** Git, GitHub, GitLab, REST API, логирование и мониторинг.
+### **2024-06-01 - 2026-12-30** | **Т2 (ООО "Т2 Mobail")**, Irkutsk
+*Engineer of operation of subsystems of base stations.*
+* **Responsibilities:** 
+  * Ensure the operation and maintenance of 2G, 3G, and 4G controller and base station equipment.
+  * Provide local support for emergency recovery and restoration of controller equipment.
+  * Support the commissioning of new base station controller nodes.
+  * Provide technical support to regional engineers responsible for base station and transport network operations, as well as switch operation engineers, regarding issues related to the operation of the base station subsystem.
+  * Troubleshoot and resolve emergency situations involving controller and base station equipment.
+* **Progress:**
+  * Independently developed a set of Python scripts to automate my own workflows for processing and analyzing technical data from Ericsson and Nokia base stations. The solution reduced manual work and accelerated data preparation.
+  * Automated the backup process for base station configuration files.
+  * Developed an internal information web portal using Django and Django REST Framework (DRF) for validating, processing, and analyzing technical parameters of Ericsson and Nokia equipment, consolidating previously fragmented operations into a single tool.
+  * Independently developed SQL tools for querying, validating, and analyzing operational data, automating part of my routine tasks and reducing the time required to prepare technical information.
+* **Tools:**
+  * Python, PowerShell, Bash, Mysql, Ericsson, Nokia, Vba, RCNE controllers, TRX master, AMOS, CLI, ENM, Netact
 
----
+### **2022-11-01 - 2024-05-30** | **IAC support GAS justice**, Irkutsk
+*Engineer / System Administrator*
+* **Responsibilities:**
+  * Installation and updating of specialized software.
+  * Post-warranty repair of computer equipment.
+  * Administration of local computing systems.
+  * Ensuring information security.
+* **Tools:**
+  * PowerShell, Windows Server, Hyper-V, Viirtualbox, Oracle, Firebird.
 
-## Опыт работы
-
-### **Июнь 2024 — По настоящее время** | **Т2 (ООО "Т2 Мобайл")**, Иркутск
-*Позиция: Инженер эксплуатации подсистем базовых станций / Python Backend Developer*
-* **Обязанности:** 
-  * Обеспечение стабильной работы и обслуживания контроллеров и оборудования базовых станций (2G, 3G, 4G).
-  * Локальная и региональная техническая поддержка инженеров, аварийное восстановление работоспособности систем.
-* **Достижения и прогресс:**
-  * Разработал внутренний информационный веб-портал на **Django / DRF** для проверки, валидации и консолидации фрагментированных технических параметров оборудования Ericsson и Nokia в единый инструмент. Настроил деплой через **Docker** и **Nginx**.
-  * Самостоятельно написал комплекс скриптов на **Python (BeautifulSoup, Selenium)** и **SQL** для парсинга, автоматической обработки и анализа больших объемов операционных данных, что сократило рутину и ускорило подготовку отчетов.
-  * Автоматизировал процессы резервного копирования конфигурационных файлов базовых станций с помощью **PowerShell** и **Bash**.
-
-### **Ноябрь 2022 — Май 2024** | **ИАЦ поддержки ГАС Правосудие**, Иркутск
-*Позиция: Инженер 2 категории / Системный администратор*
-* **Обязанности и достижения:**
-  * Комплексное администрирование парка серверов на базе Windows Server и Linux.
-  * Разработка архитектуры и автоматизация процессов регулярного резервного копирования данных с использованием PowerShell.
-
-### **Март 2018 — Ноябрь 2022** | **ВГУЮ (Иркутский институт)**, Иркутск
-*Позиция: Технический специалист*
-* **Обязанности и достижения:**
-  * Спроектировал и реализовал инфраструктурное решение для централизованного развертывания Linux в компьютерных классах (настройка виртуального сервера, сетевая раздача установочных образов). Это позволило кардинально сократить время развертывания ОС и ручные операции администрирования.
-  * Писал скрипты автоматизации на Python для обработки и выгрузки данных на внутреннем сайте организации.
-
----
-
-## Проекты на GitHub
-
-* **Django Web Services** [github.com/it38dato/webDato38it](https://github.com/it38dato/webDato38it)
-  *Стек:* Django, DRF, Docker, Nginx, PostgreSQL.  
-  Разработка backend-части информационного портала, реализация REST API, контейнеризация приложения и настройка веб-сервера для production.
-* **Data Parsing & ETL-scripts** [github.com/it38dato/parsingDb](https://github.com/it38dato/parsingDb)
-  *Стек:* Python, BeautifulSoup, Selenium, SQL, PostgreSQL/MySQL.  
-  Скрипты для многопоточного сбора данных с внешних веб-ресурсов, их последующей очистки, трансформации и загрузки в реляционные базы данных.
-* **Telegram Bot** [github.com/it38dato/bots](https://github.com/it38dato/bots)
-  *Стек:* Python, aiogram, requests, Telegram API, Docker.  
-  Бот для перевода текста с валидацией пользовательских запросов, логированием процессов и стабильным запуском в Docker-контейнере.
-* **Backup Скрипты** [github.com/it38dato/backupFiles](https://github.com/it38dato/backupFiles)
-  *Стек:* PowerShell, Bash.  
-  Система автоматизации создания бэкапов конфигураций и баз данных по расписанию.
+### **2018-03-01 - 2022-11-01** | **VGU (Irkutsk Institute)**, Irkutsk
+*Technical specialist*
+* **Responsibilities:**
+  * Software installation and updates.
+  * Computer hardware repair.
+  * Administration of local computing systems.
+  * Website administration.
+* **Progress:**
+  * Implemented an infrastructure solution for centralized Linux deployment in computer classrooms, set up a virtual server and network distribution of installation images, significantly reduced the time of OS installation and manual administration operations.
+* **Tools:**
+  * Python, Bash, Linux, Windows, Html, Hyper-V.
 
 ---
 
-## Образование
+## Education
 
-**Иркутский государственный университет (ИГУ)** | *2011 — 2018*
-1. **Магистратура:** Электроника и наноэлектроника.
-2. **Бакалавриат:** Информационные технологии и телекоммуникационные системы.
-3. **Дополнительное образование:** Информационная безопасность.
+### **2017-09-01 - 2018-05-30** | **Irkutsk State University**, Irkutsk
+*Additional education in Information security*
 
-### Сертификаты и курсы:
-* **Инженер облачных сервисов** — Яндекс.Практикум
-* **Data Engineer** — СберУниверситет
-* **English Level Elementary A** — Easy School
+### **2015-09-01 - 2017-05-30** | **Irkutsk State University**, Irkutsk
+*Master's Degree in Electronics and Nanoelectronics*
+
+### **2011-09-01 - 2015-05-30** | **Irkutsk State University**, Irkutsk
+*Bachelor's Degree in Information Technology and Telecommunication Systems*
+
+---
+
+### Certificates:
+
+### **2022-09-01 - 2023-06-30** | **SberUniversity**, Remote
+*Data Engineer*
+
+### **2022-06-01 - 2022-09-30** | **Yandex.Practikum**, Remote
+*Cloud Services Engineer*
+
+### **2019-09-01 - 2020-09-30** | **Easy School**, Irkutsk
+*English Level Elementary A*
+
+### **2015-09-01 - 2016-09-30** | **Etalon**, Irkutsk
+*C/C++ Programming*
