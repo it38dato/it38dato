@@ -52,7 +52,9 @@ System Administrator / Technical Support Specialist
 - Irkutsk State University — Master's Degree in Electronics and Nanoelectronics (2017)
 - Irkutsk State University — Bachelor's Degree in IT and Telecommunication Systems (2015)
 - Irkutsk State University — Additional Qualification in Information Security (2019)
+
 Courses:
+
 - Data Engineer - SberUniversity (2023)
 - Cloud Services Engineer - Yandex Practicum (2022)
 - English Level Elementary A - Easy School (2020)
