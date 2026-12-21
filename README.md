@@ -1,14 +1,14 @@
 # David Gabunia
 
 Python Backend Developer | L3 Support & Automation Engineer
-• Location: Irkutsk, Russia (Remote / Office)
-• Email: it38dato@yandex.ru | it38dato@gmail.com
-• Telegram: @DatoUser
-• Portfolio: it38dato.github.io/it38dato
-• LinkedIn: linkedin.com/in/david-gabuniia-58918b360
+
+- Location: Irkutsk, Russia (Remote / Office)
+- Email: it38dato@yandex.ru | it38dato@gmail.com
+- Telegram: @DatoUser
+- Portfolio: it38dato.github.io/it38dato
+- LinkedIn: linkedin.com/in/david-gabuniia-58918b360
 
 ---
-
 
 ## About me
 
