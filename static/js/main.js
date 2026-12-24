@@ -98,3 +98,47 @@ function card__hidden(curobj){
     else
         folder.display="none"
 }
+
+document.addEventListener("DOMContentLoaded", () => {
+  // Регулярка: 1) грузинская фраза, 2) первый дефис/тире, 3) транскрипция и перевод
+  const lineRegex = /^([^\n]*[\u10A0-\u10FF][^\n]*?)\s+([-—])\s+(.+)$/;
+
+  // Выбираем все абзацы или элементы списка (подправьте селектор при необходимости)
+  const elements = document.querySelectorAll("p, li");
+
+  elements.forEach((el) => {
+    // Пропускаем элементы, внутри которых есть вложенные теги
+    if (el.children.length > 0) return;
+
+    const text = el.textContent.trim();
+    const match = text.match(lineRegex);
+
+    if (match) {
+      const [, georgianPart, dash, hiddenPart] = match;
+
+      el.innerHTML = "";
+
+      // 1. Грузинское слово/фраза
+      const geoSpan = document.createElement("span");
+      geoSpan.textContent = georgianPart;
+
+      // 2. Первый дефис (кнопка-триггер)
+      const dashBtn = document.createElement("span");
+      dashBtn.className = "geo-toggle";
+      dashBtn.textContent = dash;
+      dashBtn.title = "Нажмите, чтобы показать произношение и перевод";
+
+      // 3. Скрытая часть (транскрипция + перевод)
+      const spoilerSpan = document.createElement("span");
+      spoilerSpan.className = "geo-spoiler";
+      spoilerSpan.textContent = hiddenPart;
+
+      // Открытие/закрытие по клику на дефис (и на саму шторку для удобства)
+      const toggleSpoiler = () => spoilerSpan.classList.toggle("revealed");
+      dashBtn.addEventListener("click", toggleSpoiler);
+      spoilerSpan.addEventListener("click", toggleSpoiler);
+
+      el.append(geoSpan, dashBtn, spoilerSpan);
+    }
+  });
+});
