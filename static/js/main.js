@@ -135,30 +135,32 @@ function initGeorgianSpoilers(root = document.body) {
         const wrapper = document.createElement("span");
         wrapper.className = "geo-processed";
 
+        // 1. Грузинское слово/фраза
         const geoSpan = document.createElement("span");
         geoSpan.textContent = georgianPart;
 
-        const dashBtn = document.createElement("span");
-        dashBtn.className = "geo-toggle";
-        dashBtn.textContent = dash;
-        dashBtn.title = "Нажмите, чтобы показать произношение и перевод";
+        // 2. Единая кликабельная плашка (дефис + скрытый текст)
+        const spoilerBox = document.createElement("span");
+        spoilerBox.className = "geo-spoiler";
+        spoilerBox.title = "Нажмите, чтобы показать или скрыть перевод";
 
-        const spoilerSpan = document.createElement("span");
-        spoilerSpan.className = "geo-spoiler";
-        spoilerSpan.textContent = hiddenPart;
+        const dashSpan = document.createElement("span");
+        dashSpan.className = "geo-dash";
+        dashSpan.textContent = dash + " ";
 
-        const toggleSpoiler = (e) => {
-          e.stopPropagation(); // чтобы не срабатывало сворачивание карточки
-          spoilerSpan.classList.toggle("revealed");
-        };
+        const textSpan = document.createElement("span");
+        textSpan.className = "geo-text";
+        textSpan.textContent = hiddenPart;
 
-        dashBtn.addEventListener("click", toggleSpoiler);
-        spoilerSpan.addEventListener("click", toggleSpoiler);
+        spoilerBox.append(dashSpan, textSpan);
 
-        wrapper.append(geoSpan, dashBtn, spoilerSpan);
+        spoilerBox.addEventListener("click", (e) => {
+          e.stopPropagation();
+          spoilerBox.classList.toggle("revealed");
+        });
+
+        wrapper.append(geoSpan, spoilerBox);
         fragment.appendChild(wrapper);
-      } else {
-        fragment.appendChild(document.createTextNode(line));
       }
 
       if (index < lines.length - 1) {

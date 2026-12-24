@@ -42,45 +42,49 @@ body{
     margin-bottom: 0;
 }
 
-/* Кликабельный дефис */
-.geo-toggle {
-  cursor: pointer;
+/* Единая кликабельная плашка для дефиса и скрытого текста */
+.geo-spoiler {
   display: inline-block;
-  padding: 0 6px;
-  margin: 0 2px;
-  border-radius: 4px;
+  cursor: pointer;
   background-color: #2d333b;
-  color: #58a6ff;
-  font-weight: bold;
+  border-radius: 4px;
+  padding: 1px 8px;
+  margin-left: 4px;
   user-select: none;
-  transition: background-color 0.2s, transform 0.1s;
+  transition: background-color 0.2s ease;
 }
 
-.geo-toggle:hover {
+.geo-spoiler:hover {
   background-color: #3b434d;
 }
 
-.geo-toggle:active {
-  transform: scale(0.95);
+/* Сам дефис всегда виден */
+.geo-dash {
+  color: #58a6ff;
+  font-weight: bold;
 }
 
-/* Темная шторка для транскрипции и перевода */
-.geo-spoiler {
-  background-color: #2d333b; /* Цвет заштриховки/фона */
-  color: transparent;        /* Прячем текст */
-  border-radius: 4px;
-  padding: 1px 6px;
-  user-select: none;
-  cursor: pointer;
-  transition: background-color 0.25s ease, color 0.25s ease;
+/* Текст транскрипции и перевода скрыт до клика */
+.geo-text {
+  color: transparent;
+  transition: color 0.2s ease;
 }
 
-/* Открытое состояние */
+/* Открытое состояние по клику на плашку */
 .geo-spoiler.revealed {
   background-color: rgba(255, 255, 255, 0.06);
-  color: inherit;
   user-select: text;
 }
+
+.geo-spoiler.revealed .geo-dash {
+  color: inherit;
+  font-weight: normal;
+}
+
+.geo-spoiler.revealed .geo-text {
+  color: inherit;
+}
+
 
 
 @media (max-width: 750px){
