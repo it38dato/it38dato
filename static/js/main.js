@@ -99,46 +99,94 @@ function card__hidden(curobj){
         folder.display="none"
 }
 
-document.addEventListener("DOMContentLoaded", () => {
-  // Регулярка: 1) грузинская фраза, 2) первый дефис/тире, 3) транскрипция и перевод
+function initGeorgianSpoilers(root = document.body) {
+  if (!root) return;
+
+  // Ищем текстовые узлы с грузинскими буквами и дефисом/тире
+  const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null);
+  const textNodes = [];
+  let node;
+
+  while ((node = walker.nextNode())) {
+    if (
+      /[\u10A0-\u10FF]/.test(node.nodeValue) &&
+      !node.parentElement.closest(".geo-processed, .geo-spoiler, .geo-toggle, script, style")
+    ) {
+      textNodes.push(node);
+    }
+  }
+
+  // Регулярка: 1) грузинское слово/фраза, 2) дефис/тире, 3) транскрипция и перевод
   const lineRegex = /^([^\n]*[\u10A0-\u10FF][^\n]*?)\s+([-—])\s+(.+)$/;
 
-  // Выбираем все абзацы или элементы списка (подправьте селектор при необходимости)
-  const elements = document.querySelectorAll("p, li");
+  textNodes.forEach((textNode) => {
+    const lines = textNode.nodeValue.split("\n");
+    let hasMatch = false;
+    const fragment = document.createDocumentFragment();
 
-  elements.forEach((el) => {
-    // Пропускаем элементы, внутри которых есть вложенные теги
-    if (el.children.length > 0) return;
+    lines.forEach((line, index) => {
+      const trimmed = line.trim();
+      const match = trimmed.match(lineRegex);
 
-    const text = el.textContent.trim();
-    const match = text.match(lineRegex);
+      if (match) {
+        hasMatch = true;
+        const [, georgianPart, dash, hiddenPart] = match;
 
-    if (match) {
-      const [, georgianPart, dash, hiddenPart] = match;
+        const wrapper = document.createElement("span");
+        wrapper.className = "geo-processed";
 
-      el.innerHTML = "";
+        const geoSpan = document.createElement("span");
+        geoSpan.textContent = georgianPart;
 
-      // 1. Грузинское слово/фраза
-      const geoSpan = document.createElement("span");
-      geoSpan.textContent = georgianPart;
+        const dashBtn = document.createElement("span");
+        dashBtn.className = "geo-toggle";
+        dashBtn.textContent = dash;
+        dashBtn.title = "Нажмите, чтобы показать произношение и перевод";
 
-      // 2. Первый дефис (кнопка-триггер)
-      const dashBtn = document.createElement("span");
-      dashBtn.className = "geo-toggle";
-      dashBtn.textContent = dash;
-      dashBtn.title = "Нажмите, чтобы показать произношение и перевод";
+        const spoilerSpan = document.createElement("span");
+        spoilerSpan.className = "geo-spoiler";
+        spoilerSpan.textContent = hiddenPart;
 
-      // 3. Скрытая часть (транскрипция + перевод)
-      const spoilerSpan = document.createElement("span");
-      spoilerSpan.className = "geo-spoiler";
-      spoilerSpan.textContent = hiddenPart;
+        const toggleSpoiler = (e) => {
+          e.stopPropagation(); // чтобы не срабатывало сворачивание карточки
+          spoilerSpan.classList.toggle("revealed");
+        };
 
-      // Открытие/закрытие по клику на дефис (и на саму шторку для удобства)
-      const toggleSpoiler = () => spoilerSpan.classList.toggle("revealed");
-      dashBtn.addEventListener("click", toggleSpoiler);
-      spoilerSpan.addEventListener("click", toggleSpoiler);
+        dashBtn.addEventListener("click", toggleSpoiler);
+        spoilerSpan.addEventListener("click", toggleSpoiler);
 
-      el.append(geoSpan, dashBtn, spoilerSpan);
+        wrapper.append(geoSpan, dashBtn, spoilerSpan);
+        fragment.appendChild(wrapper);
+      } else {
+        fragment.appendChild(document.createTextNode(line));
+      }
+
+      if (index < lines.length - 1) {
+        fragment.appendChild(document.createTextNode("\n"));
+      }
+    });
+
+    if (hasMatch && textNode.parentNode) {
+      textNode.parentNode.replaceChild(fragment, textNode);
     }
   });
+}
+
+// 1. Запуск при загрузке DOM и при полной загрузке страницы
+document.addEventListener("DOMContentLoaded", () => initGeorgianSpoilers());
+window.addEventListener("load", () => initGeorgianSpoilers());
+
+// 2. Следим за динамическим добавлением текста (если он рендерится JS-скриптом)
+const observer = new MutationObserver((mutations) => {
+  mutations.forEach((mutation) => {
+    mutation.addedNodes.forEach((addedNode) => {
+      if (addedNode.nodeType === Node.ELEMENT_NODE) {
+        initGeorgianSpoilers(addedNode);
+      }
+    });
+  });
+});
+
+document.addEventListener("DOMContentLoaded", () => {
+  observer.observe(document.body, { childList: true, subtree: true });
 });
